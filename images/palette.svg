@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1004" height="688" viewBox="0 0 1004 688" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect x="0" y="0" width="1004" height="344" fill="#0c0a09"/>
+<text x="28" y="40" font-size="16" font-weight="bold" fill="#f5f5f4">machan dark</text>
+<rect x="28" y="58" width="84" height="44" rx="6" fill="#0c0a09" stroke="#292524"/>
+<text x="28" y="118" font-size="12" fill="#f5f5f4">bg</text>
+<text x="28" y="132" font-size="11" fill="#a8a29e">#0c0a09</text>
+<rect x="124" y="58" width="84" height="44" rx="6" fill="#1c1917" stroke="#292524"/>
+<text x="124" y="118" font-size="12" fill="#f5f5f4">bg_alt</text>
+<text x="124" y="132" font-size="11" fill="#a8a29e">#1c1917</text>
+<rect x="220" y="58" width="84" height="44" rx="6" fill="#292524" stroke="#292524"/>
+<text x="220" y="118" font-size="12" fill="#f5f5f4">bg_sel</text>
+<text x="220" y="132" font-size="11" fill="#a8a29e">#292524</text>
+<rect x="316" y="58" width="84" height="44" rx="6" fill="#44403c" stroke="#292524"/>
+<text x="316" y="118" font-size="12" fill="#f5f5f4">nr</text>
+<text x="316" y="132" font-size="11" fill="#a8a29e">#44403c</text>
+<rect x="412" y="58" width="84" height="44" rx="6" fill="#8c857f" stroke="#292524"/>
+<text x="412" y="118" font-size="12" fill="#f5f5f4">ash</text>
+<text x="412" y="132" font-size="11" fill="#a8a29e">#8c857f</text>
+<rect x="508" y="58" width="84" height="44" rx="6" fill="#a8a29e" stroke="#292524"/>
+<text x="508" y="118" font-size="12" fill="#f5f5f4">muted</text>
+<text x="508" y="132" font-size="11" fill="#a8a29e">#a8a29e</text>
+<rect x="604" y="58" width="84" height="44" rx="6" fill="#f5f5f4" stroke="#292524"/>
+<text x="604" y="118" font-size="12" fill="#f5f5f4">fg</text>
+<text x="604" y="132" font-size="11" fill="#a8a29e">#f5f5f4</text>
+<rect x="700" y="58" width="84" height="44" rx="6" fill="#fde68a" stroke="#292524"/>
+<text x="700" y="118" font-size="12" fill="#f5f5f4">comment</text>
+<text x="700" y="132" font-size="11" fill="#a8a29e">#fde68a</text>
+<rect x="796" y="58" width="84" height="44" rx="6" fill="#fb923c" stroke="#292524"/>
+<text x="796" y="118" font-size="12" fill="#f5f5f4">accent</text>
+<text x="796" y="132" font-size="11" fill="#a8a29e">#fb923c</text>
+<rect x="892" y="58" width="84" height="44" rx="6" fill="#ea580c" stroke="#292524"/>
+<text x="892" y="118" font-size="12" fill="#f5f5f4">accent2</text>
+<text x="892" y="132" font-size="11" fill="#a8a29e">#ea580c</text>
+<rect x="28" y="148" width="84" height="44" rx="6" fill="#eea099" stroke="#292524"/>
+<text x="28" y="208" font-size="12" fill="#f5f5f4">red</text>
+<text x="28" y="222" font-size="11" fill="#a8a29e">#eea099</text>
+<rect x="124" y="148" width="84" height="44" rx="6" fill="#ec9eaf" stroke="#292524"/>
+<text x="124" y="208" font-size="12" fill="#f5f5f4">rose</text>
+<text x="124" y="222" font-size="11" fill="#a8a29e">#ec9eaf</text>
+<rect x="220" y="148" width="84" height="44" rx="6" fill="#e49fc5" stroke="#292524"/>
+<text x="220" y="208" font-size="12" fill="#f5f5f4">pink</text>
+<text x="220" y="222" font-size="11" fill="#a8a29e">#e49fc5</text>
+<rect x="316" y="148" width="84" height="44" rx="6" fill="#d4a3dc" stroke="#292524"/>
+<text x="316" y="208" font-size="12" fill="#f5f5f4">fuchsia</text>
+<text x="316" y="222" font-size="11" fill="#a8a29e">#d4a3dc</text>
+<rect x="412" y="148" width="84" height="44" rx="6" fill="#c2a9ea" stroke="#292524"/>
+<text x="412" y="208" font-size="12" fill="#f5f5f4">purple</text>
+<text x="412" y="222" font-size="11" fill="#a8a29e">#c2a9ea</text>
+<rect x="508" y="148" width="84" height="44" rx="6" fill="#b3aef2" stroke="#292524"/>
+<text x="508" y="208" font-size="12" fill="#f5f5f4">violet</text>
+<text x="508" y="222" font-size="11" fill="#a8a29e">#b3aef2</text>
+<rect x="604" y="148" width="84" height="44" rx="6" fill="#a2b4f5" stroke="#292524"/>
+<text x="604" y="208" font-size="12" fill="#f5f5f4">indigo</text>
+<text x="604" y="222" font-size="11" fill="#a8a29e">#a2b4f5</text>
+<rect x="700" y="148" width="84" height="44" rx="6" fill="#8fbaf4" stroke="#292524"/>
+<text x="700" y="208" font-size="12" fill="#f5f5f4">blue</text>
+<text x="700" y="222" font-size="11" fill="#a8a29e">#8fbaf4</text>
+<rect x="796" y="148" width="84" height="44" rx="6" fill="#79c1ec" stroke="#292524"/>
+<text x="796" y="208" font-size="12" fill="#f5f5f4">sky</text>
+<text x="796" y="222" font-size="11" fill="#a8a29e">#79c1ec</text>
+<rect x="892" y="148" width="84" height="44" rx="6" fill="#67c8db" stroke="#292524"/>
+<text x="892" y="208" font-size="12" fill="#f5f5f4">cyan</text>
+<text x="892" y="222" font-size="11" fill="#a8a29e">#67c8db</text>
+<rect x="28" y="238" width="84" height="44" rx="6" fill="#67cbc3" stroke="#292524"/>
+<text x="28" y="298" font-size="12" fill="#f5f5f4">teal</text>
+<text x="28" y="312" font-size="11" fill="#a8a29e">#67cbc3</text>
+<rect x="124" y="238" width="84" height="44" rx="6" fill="#7ccba6" stroke="#292524"/>
+<text x="124" y="298" font-size="12" fill="#f5f5f4">emerald</text>
+<text x="124" y="312" font-size="11" fill="#a8a29e">#7ccba6</text>
+<rect x="220" y="238" width="84" height="44" rx="6" fill="#91c892" stroke="#292524"/>
+<text x="220" y="298" font-size="12" fill="#f5f5f4">green</text>
+<text x="220" y="312" font-size="11" fill="#a8a29e">#91c892</text>
+<rect x="316" y="238" width="84" height="44" rx="6" fill="#a9c27f" stroke="#292524"/>
+<text x="316" y="298" font-size="12" fill="#f5f5f4">lime</text>
+<text x="316" y="312" font-size="11" fill="#a8a29e">#a9c27f</text>
+<rect x="412" y="238" width="84" height="44" rx="6" fill="#c5b970" stroke="#292524"/>
+<text x="412" y="298" font-size="12" fill="#f5f5f4">yellow</text>
+<text x="412" y="312" font-size="11" fill="#a8a29e">#c5b970</text>
+<rect x="508" y="238" width="84" height="44" rx="6" fill="#d9b070" stroke="#292524"/>
+<text x="508" y="298" font-size="12" fill="#f5f5f4">amber</text>
+<text x="508" y="312" font-size="11" fill="#a8a29e">#d9b070</text>
+<rect x="604" y="238" width="84" height="44" rx="6" fill="#fb923c" stroke="#292524"/>
+<text x="604" y="298" font-size="12" fill="#f5f5f4">orange</text>
+<text x="604" y="312" font-size="11" fill="#a8a29e">#fb923c</text>
+<rect x="700" y="238" width="84" height="44" rx="6" fill="#a8a29e" stroke="#292524"/>
+<text x="700" y="298" font-size="12" fill="#f5f5f4">stone</text>
+<text x="700" y="312" font-size="11" fill="#a8a29e">#a8a29e</text>
+<rect x="796" y="238" width="84" height="44" rx="6" fill="#d6c8b6" stroke="#292524"/>
+<text x="796" y="298" font-size="12" fill="#f5f5f4">sand</text>
+<text x="796" y="312" font-size="11" fill="#a8a29e">#d6c8b6</text>
+<rect x="892" y="238" width="84" height="44" rx="6" fill="#ff3b3b" stroke="#292524"/>
+<text x="892" y="298" font-size="12" fill="#f5f5f4">squiggle</text>
+<text x="892" y="312" font-size="11" fill="#a8a29e">#ff3b3b</text>
+<rect x="0" y="344" width="1004" height="344" fill="#fafaf9"/>
+<text x="28" y="384" font-size="16" font-weight="bold" fill="#1c1917">machan light</text>
+<rect x="28" y="402" width="84" height="44" rx="6" fill="#fafaf9" stroke="#e7e5e4"/>
+<text x="28" y="462" font-size="12" fill="#1c1917">bg</text>
+<text x="28" y="476" font-size="11" fill="#78716c">#fafaf9</text>
+<rect x="124" y="402" width="84" height="44" rx="6" fill="#f5f5f4" stroke="#e7e5e4"/>
+<text x="124" y="462" font-size="12" fill="#1c1917">bg_alt</text>
+<text x="124" y="476" font-size="11" fill="#78716c">#f5f5f4</text>
+<rect x="220" y="402" width="84" height="44" rx="6" fill="#e7e5e4" stroke="#e7e5e4"/>
+<text x="220" y="462" font-size="12" fill="#1c1917">bg_sel</text>
+<text x="220" y="476" font-size="11" fill="#78716c">#e7e5e4</text>
+<rect x="316" y="402" width="84" height="44" rx="6" fill="#d6d3d1" stroke="#e7e5e4"/>
+<text x="316" y="462" font-size="12" fill="#1c1917">nr</text>
+<text x="316" y="476" font-size="11" fill="#78716c">#d6d3d1</text>
+<rect x="412" y="402" width="84" height="44" rx="6" fill="#5a544f" stroke="#e7e5e4"/>
+<text x="412" y="462" font-size="12" fill="#1c1917">ash</text>
+<text x="412" y="476" font-size="11" fill="#78716c">#5a544f</text>
+<rect x="508" y="402" width="84" height="44" rx="6" fill="#78716c" stroke="#e7e5e4"/>
+<text x="508" y="462" font-size="12" fill="#1c1917">muted</text>
+<text x="508" y="476" font-size="11" fill="#78716c">#78716c</text>
+<rect x="604" y="402" width="84" height="44" rx="6" fill="#1c1917" stroke="#e7e5e4"/>
+<text x="604" y="462" font-size="12" fill="#1c1917">fg</text>
+<text x="604" y="476" font-size="11" fill="#78716c">#1c1917</text>
+<rect x="700" y="402" width="84" height="44" rx="6" fill="#f59e0b" stroke="#e7e5e4"/>
+<text x="700" y="462" font-size="12" fill="#1c1917">comment</text>
+<text x="700" y="476" font-size="11" fill="#78716c">#f59e0b</text>
+<rect x="796" y="402" width="84" height="44" rx="6" fill="#ea580c" stroke="#e7e5e4"/>
+<text x="796" y="462" font-size="12" fill="#1c1917">accent</text>
+<text x="796" y="476" font-size="11" fill="#78716c">#ea580c</text>
+<rect x="892" y="402" width="84" height="44" rx="6" fill="#fb923c" stroke="#e7e5e4"/>
+<text x="892" y="462" font-size="12" fill="#1c1917">accent2</text>
+<text x="892" y="476" font-size="11" fill="#78716c">#fb923c</text>
+<rect x="28" y="492" width="84" height="44" rx="6" fill="#ac5853" stroke="#e7e5e4"/>
+<text x="28" y="552" font-size="12" fill="#1c1917">red</text>
+<text x="28" y="566" font-size="11" fill="#78716c">#ac5853</text>
+<rect x="124" y="492" width="84" height="44" rx="6" fill="#a9576c" stroke="#e7e5e4"/>
+<text x="124" y="552" font-size="12" fill="#1c1917">rose</text>
+<text x="124" y="566" font-size="11" fill="#78716c">#a9576c</text>
+<rect x="220" y="492" width="84" height="44" rx="6" fill="#a15883" stroke="#e7e5e4"/>
+<text x="220" y="552" font-size="12" fill="#1c1917">pink</text>
+<text x="220" y="566" font-size="11" fill="#78716c">#a15883</text>
+<rect x="316" y="492" width="84" height="44" rx="6" fill="#925d9b" stroke="#e7e5e4"/>
+<text x="316" y="552" font-size="12" fill="#1c1917">fuchsia</text>
+<text x="316" y="566" font-size="11" fill="#78716c">#925d9b</text>
+<rect x="412" y="492" width="84" height="44" rx="6" fill="#8164aa" stroke="#e7e5e4"/>
+<text x="412" y="552" font-size="12" fill="#1c1917">purple</text>
+<text x="412" y="566" font-size="11" fill="#78716c">#8164aa</text>
+<rect x="508" y="492" width="84" height="44" rx="6" fill="#7169b1" stroke="#e7e5e4"/>
+<text x="508" y="552" font-size="12" fill="#1c1917">violet</text>
+<text x="508" y="566" font-size="11" fill="#78716c">#7169b1</text>
+<rect x="604" y="492" width="84" height="44" rx="6" fill="#5e6fb5" stroke="#e7e5e4"/>
+<text x="604" y="552" font-size="12" fill="#1c1917">indigo</text>
+<text x="604" y="566" font-size="11" fill="#78716c">#5e6fb5</text>
+<rect x="700" y="492" width="84" height="44" rx="6" fill="#4776b4" stroke="#e7e5e4"/>
+<text x="700" y="552" font-size="12" fill="#1c1917">blue</text>
+<text x="700" y="566" font-size="11" fill="#78716c">#4776b4</text>
+<rect x="796" y="492" width="84" height="44" rx="6" fill="#1f7dac" stroke="#e7e5e4"/>
+<text x="796" y="552" font-size="12" fill="#1c1917">sky</text>
+<text x="796" y="566" font-size="11" fill="#78716c">#1f7dac</text>
+<rect x="892" y="492" width="84" height="44" rx="6" fill="#098395" stroke="#e7e5e4"/>
+<text x="892" y="552" font-size="12" fill="#1c1917">cyan</text>
+<text x="892" y="566" font-size="11" fill="#78716c">#098395</text>
+<rect x="28" y="582" width="84" height="44" rx="6" fill="#08867f" stroke="#e7e5e4"/>
+<text x="28" y="642" font-size="12" fill="#1c1917">teal</text>
+<text x="28" y="656" font-size="11" fill="#78716c">#08867f</text>
+<rect x="124" y="582" width="84" height="44" rx="6" fill="#218862" stroke="#e7e5e4"/>
+<text x="124" y="642" font-size="12" fill="#1c1917">emerald</text>
+<text x="124" y="656" font-size="11" fill="#78716c">#218862</text>
+<rect x="220" y="582" width="84" height="44" rx="6" fill="#47854a" stroke="#e7e5e4"/>
+<text x="220" y="642" font-size="12" fill="#1c1917">green</text>
+<text x="220" y="656" font-size="11" fill="#78716c">#47854a</text>
+<rect x="316" y="582" width="84" height="44" rx="6" fill="#667f30" stroke="#e7e5e4"/>
+<text x="316" y="642" font-size="12" fill="#1c1917">lime</text>
+<text x="316" y="656" font-size="11" fill="#78716c">#667f30</text>
+<rect x="412" y="582" width="84" height="44" rx="6" fill="#847514" stroke="#e7e5e4"/>
+<text x="412" y="642" font-size="12" fill="#1c1917">yellow</text>
+<text x="412" y="656" font-size="11" fill="#78716c">#847514</text>
+<rect x="508" y="582" width="84" height="44" rx="6" fill="#976b15" stroke="#e7e5e4"/>
+<text x="508" y="642" font-size="12" fill="#1c1917">amber</text>
+<text x="508" y="656" font-size="11" fill="#78716c">#976b15</text>
+<rect x="604" y="582" width="84" height="44" rx="6" fill="#ea580c" stroke="#e7e5e4"/>
+<text x="604" y="642" font-size="12" fill="#1c1917">orange</text>
+<text x="604" y="656" font-size="11" fill="#78716c">#ea580c</text>
+<rect x="700" y="582" width="84" height="44" rx="6" fill="#57534e" stroke="#e7e5e4"/>
+<text x="700" y="642" font-size="12" fill="#1c1917">stone</text>
+<text x="700" y="656" font-size="11" fill="#78716c">#57534e</text>
+<rect x="796" y="582" width="84" height="44" rx="6" fill="#93846f" stroke="#e7e5e4"/>
+<text x="796" y="642" font-size="12" fill="#1c1917">sand</text>
+<text x="796" y="656" font-size="11" fill="#78716c">#93846f</text>
+<rect x="892" y="582" width="84" height="44" rx="6" fill="#e11d1d" stroke="#e7e5e4"/>
+<text x="892" y="642" font-size="12" fill="#1c1917">squiggle</text>
+<text x="892" y="656" font-size="11" fill="#78716c">#e11d1d</text>
+</svg>

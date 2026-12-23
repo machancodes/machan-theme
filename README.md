@@ -3,6 +3,10 @@
 A minimal colorscheme for Neovim, using the palette of [machan.codes](https://machan.codes/):
 warm stone greys with a single orange accent. Comes in dark and light variants.
 
+![machan dark](images/dark.png)
+
+![machan light](images/light.png)
+
 ## Requirements
 
 Neovim 0.11 or newer, in a terminal with true colour support (the theme turns
@@ -108,6 +112,32 @@ end,
 ```
 
 A group you set here replaces the theme's version entirely.
+
+## Palette
+
+![machan palette](images/palette.svg)
+
+`bg`, `bg_alt`, `bg_sel`, `fg`, `muted` and `accent` come from the
+[machan.codes](https://machan.codes/) stylesheet. The hues share one brightness
+and a soft saturation so none of them outshouts the orange accent; the light
+variant uses darker versions of the same hues so they stay readable on white.
+
+| Name | Dark | Light | Role |
+|---|---|---|---|
+| `bg` | `#0c0a09` | `#fafaf9` | editor background |
+| `bg_alt` | `#1c1917` | `#f5f5f4` | floats, cursor line, inactive windows |
+| `bg_sel` | `#292524` | `#e7e5e4` | selection, status line, borders |
+| `nr` | `#44403c` | `#d6d3d1` | line numbers, invisible characters |
+| `fg` | `#f5f5f4` | `#1c1917` | text, variables |
+| `muted` | `#a8a29e` | `#78716c` | keywords, operators, punctuation |
+| `comment` | `#fde68a` | `#f59e0b` | comments |
+| `accent` | `#fb923c` | `#ea580c` | strings, cursor, search, current line number |
+| `squiggle` | `#ff3b3b` | `#e11d1d` | error and warning underlines |
+
+The rest (`red`, `rose`, `pink`, `fuchsia`, `purple`, `violet`, `indigo`,
+`blue`, `sky`, `cyan`, `teal`, `emerald`, `green`, `lime`, `yellow`, `amber`,
+`orange`, `stone`, `sand`, `ash`) are shown above. Any of them can be changed
+with [`on_colors`](#changing-colours).
 
 ## What gets coloured
 
